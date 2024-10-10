@@ -1,3 +1,4 @@
+
 #  Heading 1
 
 Here is my text body.
@@ -19,7 +20,10 @@ More content under header 2.
 
 ### Heading 3
 
-
 Welcome to the ClassExamples wiki!
 
 [doreen.mcintosh@clinisys.com](mailto:doreenmcintosh@clinisys.com)
+
+
+![Picture](https://github.com/BDoreen/ClassExamples.git)
+
