@@ -20,6 +20,12 @@ More content under header 2.
 
 ### Heading 3
 
+Summary
+Prerequsites
+Steps 
+Result
+Example
+
 Welcome to the ClassExamples wiki!
 
 [doreen.mcintosh@clinisys.com](mailto:doreenmcintosh@clinisys.com)
